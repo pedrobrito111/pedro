@@ -1,1 +1,33 @@
+/*seletor body serve para todo o corpo do site*/
+body{
+    background-color: rgb(173, 7, 7);/*serve para definir a cor do fundo do site*/
+    color: rgb(16, 17, 17);/*serve para mudar a cor do corpo do site ou seja todos que não tiverem nenhuma cor em especifico vai ser a cor do body*/
+    font-family: Arial, sans-serif;/*serve para trocar o estilo da fonte*/
+}
+/*seletor h1= serve para todos os h1 do site*/
+h1{
+    color: rgb(255, 123, 0);/*serve para mudar a cor do h1*/
+    font-family:'Times New Roman', Times, serif New Roman;/*serve para trocar o estilo da fonte*/
+    font-size: 40px;/*serve para tamanho da fonte*/
+    text-align: justify;/*serve para deixar os textos do h1 justificados*/
+}
+/*seletor h2= serve para todos os h2 do site*/
+h2{
+    font-size: 30px; /*serve para tamanho da fonte*/
+    color: rgb(51, 4, 4); /*serve para mudar a cor do h2*/
+    text-align: justify; /*serve para deixar os textos do h2 justificados*/
+}
+    /*seletor p serve para todos os paragrafos do texto*/
+    p{
+    color: rgb(8, 0, 0);/*serve para mudar a cor dos paragrafos*/
+    text-align: justify; /*serve para deixar os textos dos paragrafos justificados*/
+    font-size: 20px;/*serve para tamanho da fonte*/
+}
+/*seletor .imagem serve para todas as imagens classificadas como "imagem"*/
+.imagem{
+    text-align: center; /*serve para deixar as imagens centralizada*/
+}
 
+#topo{
+    color: green;
+}
